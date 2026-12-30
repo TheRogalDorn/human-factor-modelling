@@ -12,6 +12,12 @@ This repository contains simulation and modelling software developed as part of 
 
 The code is published openly **to receive feedback, suggestions and critique** from the community. It is not a finished product.
 
+## Contents
+
+| Folder | What it is |
+|---|---|
+| [`ai_trust_cascade/`](ai_trust_cascade/) | Agent-based model of AI over-trust, skill atrophy, error cascades and shadow-AI leakage. Stage 1: small IT company (prototype). |
+
 ## ⚠️ Status and disclaimer
 
 - This is **research software under active development**. Models, parameters and results may change at any time without notice.
